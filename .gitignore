@@ -1,2 +1,14 @@
 *.sloppak
 *.pyc
+# Local conversion input/output
+Input Data/
+Output Data/
+*.sloppak
+*.ogg
+*.opus
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.aac
+convert-input-log_*.txt
